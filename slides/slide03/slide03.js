@@ -50,7 +50,7 @@ export default {
             <span class="s03-item-tag">EDM 미활용</span>
           </div>
           <div class="s03-item-desc">
-            협력사로부터 납품받은 보드 설계 데이터의 네트리스트 불일치를 수동 검토로 찾지 못해 양산 후 발견. <strong>전량 회수·폐기 및 긴급 재제작</strong> 발생.
+            협력사로부터 납품받은 보드 설계 데이터의 Netlist 불일치를 수동 검토로 찾지 못해 양산 후 발견. <strong>전량 회수·폐기 및 긴급 재제작</strong> 발생.
           </div>
         </div>
       </div>

@@ -52,7 +52,7 @@ export default {
           <a href="assets/images/HyperLynx-SI_01-1024x560.png" target="_blank" class="s04-tool-image-wrap">
             <img src="assets/images/HyperLynx-SI_01-1024x560.png" alt="HyperLynx SI/PI Summary" class="s04-tool-image">
           </a>
-          <div class="s04-tool-desc">DDR·SerDes·전원망의 신호 및 전원 무결성 시뮬레이션. 파형·아이다이어그램·임피던스 분석.</div>
+          <div class="s04-tool-desc">DDR·SerDes·전원망의 신호 및 전원 무결성 시뮬레이션. 파형·Eye Diagram·임피던스 분석.</div>
           <div class="s04-tag-list">
             <span class="s04-tag">SI 시뮬레이션</span>
             <span class="s04-tag">PI 분석</span>

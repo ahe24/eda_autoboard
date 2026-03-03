@@ -1,11 +1,11 @@
 export default {
-    id: 'slide-06',
-    title: 'HyperLynx SI/PI + FWS',
-    cssPath: './slides/slide06/slide06.css',
+  id: 'slide-06',
+  title: 'HyperLynx SI/PI + FWS',
+  cssPath: './slides/slide06/slide06.css',
 
-    render(el) {
-        el.classList.add('slide06');
-        el.innerHTML = `
+  render(el) {
+    el.classList.add('slide06');
+    el.innerHTML = `
       <div class="anim-fade-up anim-delay-1">
         <div class="slide-label">Solution Detail 2</div>
         <h2 class="slide-title">HyperLynx SI/PI 분석 · FWS 자동화</h2>
@@ -55,7 +55,7 @@ export default {
           <div class="s06-feats">
             <div class="s06-feat-item"><div class="s06-feat-dot"></div>DDR4/5·LPDDR 인터페이스 Eye diagram 분석</div>
             <div class="s06-feat-item"><div class="s06-feat-dot"></div>전원망 임피던스 프로파일·PDN 최적화</div>
-            <div class="s06-feat-item"><div class="s06-feat-dot"></div>SerDes 채널 마진 분석 (Pre/De-emphasis)</div>
+            <div class="s06-feat-item"><div class="s06-feat-dot"></div>SerDes 채널 Margin 분석 (Pre/De-emphasis)</div>
           </div>
         </div>
 
@@ -70,21 +70,21 @@ export default {
               <div class="s06-step-num">1</div>
               <div>
                 <div class="s06-step-title">설계 데이터 입력</div>
-                <div class="s06-step-desc">Xpedition 레이아웃 → FWS 자동 임포트. 스택업·재료 파라미터 자동 적용</div>
+                <div class="s06-step-desc">Xpedition 레이아웃 → FWS 자동 Import. Stack-up·재료 Parameter 자동 적용</div>
               </div>
             </div>
             <div class="s06-step">
               <div class="s06-step-num">2</div>
               <div>
                 <div class="s06-step-title">Full-Wave EM 해석 실행</div>
-                <div class="s06-step-desc">3D 전자기장 시뮬레이션 자동 실행. 복잡한 비아·패드 구조 정밀 모델링</div>
+                <div class="s06-step-desc">3D 전자기장 시뮬레이션 자동 실행. 복잡한 Via·Pad 구조 정밀 모델링</div>
               </div>
             </div>
             <div class="s06-step">
               <div class="s06-step-num">3</div>
               <div>
                 <div class="s06-step-title">S-파라미터 추출</div>
-                <div class="s06-step-desc">채널별 S-parameter 자동 추출 → HyperLynx SI 채널마진 분석과 자동 연동</div>
+                <div class="s06-step-desc">채널별 S-parameter 자동 추출 → HyperLynx SI 채널 Margin 분석과 자동 연동</div>
               </div>
             </div>
             <div class="s06-step">
@@ -117,7 +117,7 @@ export default {
         </div>
       </div>
     `;
-    },
+  },
 
-    destroy(_el) { },
+  destroy(_el) { },
 };

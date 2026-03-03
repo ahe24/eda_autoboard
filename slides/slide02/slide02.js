@@ -51,7 +51,7 @@ export default {
             <div class="s02-box-icon red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
             <div class="s02-box-content">
               <h4>물리적 결함 발생 및 인증 실패</h4>
-              <p>IR Drop, 크로스토크, EMI 규격 위반 등으로 오동작 발생</p>
+              <p>IR Drop, Crosstalk, EMI 규격 위반 등으로 오동작 발생</p>
             </div>
           </div>
 
