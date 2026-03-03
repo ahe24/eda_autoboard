@@ -1,0 +1,149 @@
+/* ===== Slide 07 — Automation Solution Overview ===== */
+.slide07 {
+    background: var(--grad-surface);
+}
+
+/* Pipeline flow */
+.s07-pipeline {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.s07-step {
+    flex: 1;
+    min-width: 140px;
+    background: var(--clr-surface);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1rem;
+    box-shadow: var(--shadow-card);
+    text-align: center;
+    transition: transform var(--trans-base);
+    position: relative;
+}
+
+.s07-step:hover {
+    transform: translateY(-5px);
+}
+
+.s07-step-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.75rem;
+}
+
+.s07-step-icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+.s07-step:nth-child(1) .s07-step-icon {
+    background: #EFF6FF;
+    color: var(--clr-primary);
+}
+
+.s07-step:nth-child(3) .s07-step-icon {
+    background: #F0FDF4;
+    color: #16A34A;
+}
+
+.s07-step:nth-child(5) .s07-step-icon {
+    background: #FFF7ED;
+    color: #EA580C;
+}
+
+.s07-step:nth-child(7) .s07-step-icon {
+    background: #F5F3FF;
+    color: #7C3AED;
+}
+
+.s07-step:nth-child(9) .s07-step-icon {
+    background: #F0FDFA;
+    color: #0D9488;
+}
+
+.s07-step-num {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.6rem;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--clr-primary);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s07-step-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 0.3rem;
+}
+
+.s07-step-desc {
+    font-size: 0.78rem;
+    color: var(--clr-text-muted);
+    line-height: 1.4;
+}
+
+.s07-arrow {
+    display: flex;
+    align-items: center;
+    padding: 0 0.6rem;
+    color: var(--clr-accent);
+}
+
+.s07-arrow svg {
+    width: 22px;
+    height: 22px;
+}
+
+/* Architecture diagram */
+.s07-arch-container {
+    margin: 0 auto var(--space-md) auto;
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    width: 95%;
+}
+
+.s07-arch-container svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Benefits strip */
+.s07-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.s07-benefit-chip {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: linear-gradient(135deg, var(--clr-primary), var(--clr-accent));
+    color: #fff;
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-sm);
+}
+
+.s07-benefit-chip svg {
+    width: 16px;
+    height: 16px;
+}

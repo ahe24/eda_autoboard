@@ -1,0 +1,160 @@
+/* ===== Slide 01 — Hero ===== */
+.slide01 {
+    background: linear-gradient(145deg, #0F2167 0%, #1B4FD8 45%, #0EA5E9 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 3rem 5rem;
+    min-height: calc(100vh - 64px);
+    height: 100%;
+}
+
+/* Circuit pattern SVG backdrop */
+.s01-bg-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.07;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.s01-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, .15);
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #fff;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(6px);
+}
+
+.s01-brand {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+    text-shadow: 0 4px 32px rgba(0, 0, 0, .25);
+    margin-bottom: 0.5rem;
+}
+
+.s01-brand span {
+    color: #67E8F9;
+    /* cyan accent */
+}
+
+.s01-tagline-kr {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+    font-weight: 300;
+    color: rgba(255, 255, 255, .88);
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.s01-tagline-en {
+    font-family: 'Inter', sans-serif;
+    font-size: clamp(0.95rem, 1.5vw, 1.15rem);
+    font-weight: 400;
+    color: rgba(255, 255, 255, .65);
+    letter-spacing: 0.04em;
+    margin-bottom: 2.5rem;
+}
+
+/* Key-point pills row */
+.s01-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+}
+
+.s01-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, .12);
+    border: 1px solid rgba(255, 255, 255, .22);
+    border-radius: 0.75rem;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    backdrop-filter: blur(6px);
+}
+
+.s01-pill svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: #67E8F9;
+}
+
+/* Target clients */
+.s01-clients {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, .6);
+}
+
+.s01-client-badge {
+    background: rgba(255, 255, 255, .1);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    color: rgba(255, 255, 255, .85);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+/* Decorative circle */
+.s01-deco-circle {
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: min(52vw, 700px);
+    height: min(52vw, 700px);
+    border-radius: 50%;
+    background: radial-gradient(circle at 40% 40%, rgba(99, 102, 241, .35) 0%, rgba(14, 165, 233, .15) 50%, transparent 70%);
+    pointer-events: none;
+}
+
+.s01-deco-ring {
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: min(38vw, 520px);
+    height: min(38vw, 520px);
+    border: 2px solid rgba(255, 255, 255, .08);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Powered by row */
+.s01-powered {
+    position: absolute;
+    bottom: 2rem;
+    right: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, .45);
+    font-family: 'Inter', sans-serif;
+}
+
+.s01-powered strong {
+    color: rgba(255, 255, 255, .75);
+}

@@ -1,0 +1,143 @@
+/* ===== Slide 03 — Pain Point (Real Cases) ===== */
+.slide03 {
+    background: var(--grad-surface);
+}
+
+.s03-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    padding-left: 2.5rem;
+    margin-bottom: var(--space-md);
+}
+
+.s03-timeline::before {
+    content: '';
+    position: absolute;
+    left: 14px;
+    top: 24px;
+    bottom: 24px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--clr-danger) 0%, var(--clr-warning) 50%, var(--clr-primary) 100%);
+    border-radius: 2px;
+}
+
+.s03-item {
+    position: relative;
+    background: var(--clr-surface);
+    border-radius: var(--radius-md);
+    padding: 1.1rem 1.4rem;
+    box-shadow: var(--shadow-card);
+    transition: transform var(--trans-base);
+}
+
+.s03-item:hover {
+    transform: translateX(6px);
+}
+
+.s03-item::before {
+    content: '';
+    position: absolute;
+    left: -2.1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px var(--clr-danger);
+    background: var(--clr-danger);
+}
+
+.s03-item:nth-child(2)::before {
+    background: var(--clr-warning);
+    box-shadow: 0 0 0 2px var(--clr-warning);
+}
+
+.s03-item:nth-child(3)::before {
+    background: var(--clr-primary);
+    box-shadow: 0 0 0 2px var(--clr-primary);
+}
+
+.s03-item:nth-child(4)::before {
+    background: #8B5CF6;
+    box-shadow: 0 0 0 2px #8B5CF6;
+}
+
+.s03-item-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.35rem;
+}
+
+.s03-item-title {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.s03-item-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    background: #FEF2F2;
+    color: var(--clr-danger);
+}
+
+.s03-item:nth-child(2) .s03-item-tag {
+    background: #FFFBEB;
+    color: var(--clr-warning);
+}
+
+.s03-item:nth-child(3) .s03-item-tag {
+    background: #EFF6FF;
+    color: var(--clr-primary);
+}
+
+.s03-item:nth-child(4) .s03-item-tag {
+    background: #F5F3FF;
+    color: #7C3AED;
+}
+
+.s03-item-desc {
+    font-size: 0.95rem;
+    color: var(--clr-text-muted);
+    line-height: 1.55;
+}
+
+/* Cost impact banner */
+.s03-impact {
+    background: linear-gradient(135deg, #1B4FD8 0%, #0EA5E9 100%);
+    border-radius: var(--radius-md);
+    padding: 1.2rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    flex-wrap: wrap;
+    color: #fff;
+    box-shadow: var(--shadow-lg);
+}
+
+.s03-impact-item {
+    text-align: center;
+}
+
+.s03-impact-num {
+    font-family: 'Inter', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.s03-impact-label {
+    font-size: 0.875rem;
+    opacity: .8;
+}
+
+.s03-impact-sep {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, .25);
+}

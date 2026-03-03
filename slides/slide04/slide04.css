@@ -1,0 +1,212 @@
+/* ===== Slide 04 — Siemens EDA Tool Ecosystem ===== */
+.slide04 {
+    background: var(--grad-surface);
+}
+
+.s04-flow {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-bottom: var(--space-md);
+    flex-wrap: wrap;
+}
+
+.s04-tool {
+    flex: 1;
+    min-width: 200px;
+    background: var(--clr-surface);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-card);
+    position: relative;
+    transition: transform var(--trans-base), box-shadow var(--trans-base);
+}
+
+.s04-tool:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+.s04-tool-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.s04-tool-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 0.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s04-tool-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.s04-tool-icon.blue {
+    background: #EFF6FF;
+    color: var(--clr-primary);
+}
+
+.s04-tool-icon.teal {
+    background: #F0FDFA;
+    color: #0D9488;
+}
+
+.s04-tool-icon.violet {
+    background: #F5F3FF;
+    color: #7C3AED;
+}
+
+.s04-tool-icon.green {
+    background: #F0FDF4;
+    color: #16A34A;
+}
+
+.s04-tool-name {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--clr-text);
+}
+
+.s04-tool-full {
+    font-size: 0.78rem;
+    color: var(--clr-text-muted);
+}
+
+.s04-tool-image-wrap {
+    display: block;
+    width: 100%;
+    height: 210px;
+    margin-bottom: 1rem;
+    border-radius: 0.4rem;
+    overflow: hidden;
+    border: 1px solid #E2E8F0;
+    transition: box-shadow var(--trans-fast), transform var(--trans-fast);
+}
+
+.s04-tool-image-wrap:hover {
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.2);
+    transform: scale(1.02);
+}
+
+.s04-tool-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* ensures images fit nicely without cropping their important parts */
+    background-color: #F8FAFC;
+    display: block;
+}
+
+.s04-tool-desc {
+    font-size: 0.88rem;
+    color: var(--clr-text-muted);
+    line-height: 1.5;
+    margin-bottom: 0.75rem;
+}
+
+.s04-tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.s04-tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+    background: var(--clr-surface-2);
+    color: var(--clr-primary);
+}
+
+/* Arrow between tools */
+.s04-arrow {
+    display: flex;
+    align-items: center;
+    padding: 0 0.75rem;
+    color: var(--clr-text-muted);
+}
+
+.s04-arrow svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* Integration banner */
+.s04-integration {
+    background: linear-gradient(135deg, #1B4FD8, #0EA5E9);
+    color: #fff;
+    border-radius: var(--radius-md);
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: var(--shadow-lg);
+}
+
+.s04-integration svg {
+    width: 22px;
+    height: 22px;
+    opacity: .85;
+}
+
+/* Modal */
+.s04-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15, 23, 42, 0.85);
+    /* dark overly */
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--trans-base);
+}
+
+.s04-modal.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.s04-modal-img {
+    max-width: 90%;
+    max-height: 90vh;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-xl);
+    transform: scale(0.95);
+    transition: transform var(--trans-base);
+    object-fit: contain;
+}
+
+.s04-modal.show .s04-modal-img {
+    transform: scale(1);
+}
+
+.s04-modal-close {
+    position: absolute;
+    top: 2rem;
+    right: 2.5rem;
+    font-size: 3rem;
+    line-height: 1;
+    color: #fff;
+    cursor: pointer;
+    transition: transform var(--trans-fast);
+    z-index: 10000;
+}
+
+.s04-modal-close:hover {
+    transform: scale(1.1);
+}

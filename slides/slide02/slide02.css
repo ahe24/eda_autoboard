@@ -1,0 +1,227 @@
+/* ===== Slide 02 — Problem Overview ===== */
+.slide02 {
+    background: var(--grad-surface);
+}
+
+.s02-header {
+    margin-bottom: var(--space-md);
+}
+
+.s02-flow-diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 0 1rem;
+    height: calc(100vh - 280px);
+    min-height: 480px;
+}
+
+.s02-flow-col {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex: 1;
+}
+
+/* Boxes */
+.s02-box-modern,
+.s02-box-issue {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid var(--clr-primary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.s02-box-issue {
+    border-left-color: #EF4444;
+}
+
+.s02-box-icon {
+    width: 48px;
+    height: 48px;
+    background: #EFF6FF;
+    color: var(--clr-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.s02-box-icon svg {
+    width: 24px;
+    height: 24px;
+}
+
+.s02-box-icon.red {
+    background: #FEE2E2;
+    color: #DC2626;
+}
+
+.s02-box-content h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--clr-heading);
+    margin-bottom: 0.4rem;
+}
+
+.s02-box-content p {
+    font-size: 1rem;
+    color: var(--clr-text-muted);
+    line-height: 1.5;
+}
+
+/* Arrows */
+.s02-arrow-vert {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    position: relative;
+}
+
+.s02-arrow-vert span {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #475569;
+    background: var(--grad-surface);
+    padding: 0 0.5rem;
+    transform: translateY(12px);
+    z-index: 2;
+}
+
+.s02-arrow-vert svg {
+    width: 28px;
+    height: 48px;
+    z-index: 1;
+}
+
+.s02-arrow-vert.red svg {
+    height: 20px;
+}
+
+.s02-arrow-horiz {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.5rem;
+}
+
+.s02-arrow-horiz svg {
+    width: 80px;
+    height: 32px;
+}
+
+/* Bottleneck Box */
+.s02-box-bottleneck {
+    background: #FFF5F5;
+    border: 2px dashed #F87171;
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.08);
+}
+
+.s02-box-bottleneck h4 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #991B1B;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.s02-box-bottleneck ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.s02-box-bottleneck li {
+    font-size: 1.05rem;
+    color: #7F1D1D;
+    line-height: 1.5;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.s02-box-bottleneck li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #DC2626;
+    font-weight: bold;
+}
+
+.s02-box-bottleneck li strong {
+    color: #B91C1C;
+    font-weight: 800;
+}
+
+/* Impact Dashboard */
+.s02-box-impact {
+    background: linear-gradient(135deg, #0F2167, #1B4FD8);
+    border-radius: var(--radius-lg);
+    padding: 1.8rem 1.5rem;
+    color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(27, 79, 216, 0.15);
+}
+
+.s02-box-impact h4 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 1.8rem;
+    color: #93C5FD;
+    letter-spacing: 0.05em;
+}
+
+.s02-impact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.s02-impact-item {
+    flex: 1;
+    text-align: center;
+}
+
+.s02-impact-item .val {
+    font-family: 'Inter', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 0.6rem;
+    color: #FFFFFF;
+}
+
+.s02-impact-item .lbl {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #E0E7FF;
+    margin-bottom: 0.4rem;
+    line-height: 1.3;
+}
+
+.s02-impact-item .sub {
+    font-size: 0.88rem;
+    color: #93C5FD;
+    opacity: 0.8;
+}
+
+.s02-impact-row .sep {
+    width: 1px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 1rem;
+}
