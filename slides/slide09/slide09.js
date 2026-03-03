@@ -54,11 +54,10 @@ export default {
               <circle cx="8.5" cy="8.5" r="1.5"/>
               <polyline points="21 15 16 10 5 21"/>
             </svg>
-            <div class="s09-img-placeholder-title">📸 납품 현장 사진</div>
+            <div class="s09-img-placeholder-title">📸 제품 사진</div>
             <div class="s09-img-placeholder-desc">
-              실제 현대자동차 제공 사진을<br>이 위치에 삽입.<br><br>
-              권장 비율: 4:3 또는 16:9<br>
-              권장 크기: 1200 × 900px 이상
+              실제 현대자동차 제공 사진<br><br>
+              권장 비율: 4:3 또는 16:9
             </div>
           </div>
 
