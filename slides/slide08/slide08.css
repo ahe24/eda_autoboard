@@ -21,13 +21,15 @@
     background: linear-gradient(90deg, #1B4FD8, #0EA5E9);
 }
 
-/* Main layout */
+/* Main layout: 3-column layout */
 .s08-layout {
     display: grid;
-    grid-template-columns: 280px 1fr;
+    grid-template-columns: 280px 560px 1fr;
     gap: 1.25rem;
     height: calc(100vh - 280px);
-    min-height: 360px;
+    min-height: 480px;
+    max-height: 600px;
+    /* Limit total height regardless of viewport if it's too tall */
 }
 
 /* Sidebar */
@@ -40,6 +42,8 @@
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    height: 100%;
+    min-height: 0;
 }
 
 .s08-sidebar-title {
@@ -236,6 +240,8 @@
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    height: 100%;
+    min-height: 0;
 }
 
 .s08-result-tabs {
@@ -403,31 +409,51 @@
     padding: 2rem;
 }
 
-/* ---- Realtime console log ---- */
+/* ---- Realtime console log card ---- */
+.s08-console-card {
+    background: #FFFFFF;
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 2px 12px rgba(15, 33, 103, .07);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+    /* Match grid cell height */
+    min-height: 0;
+    /* Crucial for flex/grid children to allow shrinking/scrolling */
+    overflow: hidden;
+    /* Prevent any unintended growth */
+}
+
 .s08-console-title {
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.09em;
     text-transform: uppercase;
     color: #475569;
-    margin-bottom: 0.3rem;
+    margin-bottom: 0px;
 }
 
 .s08-console {
     background: #020B18;
     border: 1px solid #1E293B;
     border-radius: 0.5rem;
-    padding: 0.5rem 0.6rem;
-    height: 108px;
+    padding: 1.2rem;
+    flex: 1;
+    /* Inherit fixed height from layout */
     overflow-y: auto;
     font-family: 'Consolas', 'Courier New', monospace;
-    font-size: 0.72rem;
-    line-height: 1.65;
-    flex-shrink: 0;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    min-height: 0;
+    /* Ensure it doesn't force parent to grow */
 }
 
 .s08-log-line {
-    color: #475569;
+    color: #CBD5E1;
+    /* Light slate - much better readability */
 }
 
 .s08-log-line.info {
@@ -435,11 +461,13 @@
 }
 
 .s08-log-line.ok {
-    color: #10B981;
+    color: #34D399;
+    /* Brightened emerald */
 }
 
 .s08-log-line.warn {
-    color: #F59E0B;
+    color: #FBBF24;
+    /* Brightened amber */
 }
 
 .s08-log-line.err {

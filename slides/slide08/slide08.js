@@ -66,13 +66,13 @@ export default {
               <div class="s08-progress-fill" id="s08-progress"></div>
             </div>
           </div>
+        </div>
 
-          <!-- Realtime console log -->
-          <div>
-            <div class="s08-console-title">🖥 실시간 분석 로그</div>
-            <div class="s08-console" id="s08-console">
-              <div class="s08-log-line">▶ 분석 시작 버튼을 클릭하면 로그가 표시됩니다.</div>
-            </div>
+        <!-- Realtime console log card -->
+        <div class="s08-console-card">
+          <div class="s08-sidebar-title">🖥 실시간 분석 로그</div>
+          <div class="s08-console" id="s08-console">
+            <div class="s08-log-line">▶ 분석 시작 버튼을 클릭하면 로그가 표시됩니다.</div>
           </div>
         </div>
 
